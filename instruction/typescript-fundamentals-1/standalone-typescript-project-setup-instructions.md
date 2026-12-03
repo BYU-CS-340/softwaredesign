@@ -12,20 +12,20 @@ npm is already installed on your computer.
 1. CD into the new directory
 1. Run `npm init -y`
 1. Run `npm install typescript --save-dev`
-    - This adds the most recent typescript (like ^7.0.2) into package.json devDependencies
+   - This adds the most recent typescript (like ^7.0.2) into package.json devDependencies
 1. Run `npm install @types/node --save`
-    - This adds the most recent @types/node into package.json dependencies
+   - This adds the most recent @types/node into package.json dependencies
 1. Create an src directory
 1. Create a typescript file in your src directory and write your typescript code
 1. Run `npx tsc --init`
 1. Edit compilerOptions in tsconfig.json to contain the following settings:
-    ```
-    "target": "ESNext",
-    "module": "commonjs",
-    "sourceMap": true,
-    "outDir": "./dist",
-    "rootDir": "./src",
-    ```
+   ```
+   "target": "ESNext",
+   "module": "commonjs",
+   "sourceMap": true,
+   "outDir": "./dist",
+   "rootDir": "./src",
+   ```
 1. Add other compilerOptions settings as desired
    - For example, if you want to use process.argv for arguments, you will want to make sure you have "types": ["node"] as well in tsconfig.json
    - If you are getting the error: `fs has no default export` when trying to import fs from "fs", then make sure you have Esmoduleinterop uncommented and set to true
@@ -34,7 +34,7 @@ npm is already installed on your computer.
 
 ## Running Your Typescript Code
 
-`npx tsc -p tsconfig.json && node dist/<Your Main File.js>`
+`npx tsx src/<Your Main File.ts>`
 
 ## Debugging in VS Code
 
@@ -44,22 +44,22 @@ You can setup a standalone Typescript program for debugging in VS Code by follow
 1. Select Run -> Start Debugging
 1. Under "Run and Debug", click "create a launch.json file"
 1. Replace the contents of the launch.json file with the following:
-    ```
-    {
-      "version": "0.2.0",
-      "configurations": [
-        {
-          "type": "node",
-          "request": "launch",
-          "name": "Debug Main",
-          "program": "${workspaceFolder}/dist/Main.js",
-          "outFiles": ["${workspaceFolder}/dist/**/*.js"],
-          "sourceMaps": true
-        }
-      ]
-    }
-    ```    
-      
+   ```
+   {
+     "version": "0.2.0",
+     "configurations": [
+       {
+         "type": "node",
+         "request": "launch",
+         "name": "Debug Main",
+         "program": "${workspaceFolder}/dist/Main.js",
+         "outFiles": ["${workspaceFolder}/dist/**/*.js"],
+         "sourceMaps": true
+       }
+     ]
+   }
+   ```
+
 **Note:** Change the name attribute value to a name that describes your program and change <File to Execute> inside the "args" attribute value with the name of the file you want to debug.
 
 **Note:** You can have multiple configurations inside the configurations attribute array value. This is useful if your project contains multiple Typescript programs.
