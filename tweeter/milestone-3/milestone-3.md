@@ -18,7 +18,7 @@ When you are through, you should not be accessing dummy data directly from your 
 
 Since there are 14 lambdas in this milestone (and 16 in milestone 4B), manually deploying them each time you create or update one will become tedious. In general, manually creating and configuring resources through the AWS web console is tedious and error-prone. Therefore, we recommend that you automate these tasks as described in [Automating AWS Resource Management](./automating-aws-resource-management.md). Doing so will be educational and save you a lot of time.
 
-This [diagram](/tweeter/milestone-3/ClientFolloweesArchitectureDiagram-M3.pdf) shows what your client architecture should look like when you are through with this milestone, using the followees feature as an example. Compare this to the [milestone 2A diagram](/tweeter/milestone-2a/ClientFolloweesArchitectureDiagram-M2A.pdf) to see the changes. This [diagram](/tweeter/milestone-3/ServerArchitectureDiagram-M3.pdf) shows what your server architecture should look like. 
+This [diagram](/tweeter/milestone-3/ClientFolloweesArchitectureDiagram-M3.pdf) shows what your client architecture should look like when you are through with this milestone, using the followees feature as an example. Compare this to the [milestone 2A diagram](/tweeter/milestone-2a/ClientFolloweesArchitectureDiagram-M2A.pdf) to see the changes. This [diagram](/tweeter/milestone-3/ServerArchitectureDiagram-M3.pdf) shows what your server architecture should look like.
 
 ## Design and Implementation
 
@@ -130,7 +130,7 @@ export class ClientCommunicator {
   public async doPost<REQ extends TweeterRequest, RES extends TweeterResponse>(
     req: REQ | undefined,
     endpoint: string,
-    headers?: Headers
+    headers?: Headers,
   ): Promise<RES> {
     if (headers && req) {
       headers.append("Content-type", "application/json");
@@ -146,7 +146,7 @@ export class ClientCommunicator {
     const params = this.getParams(
       "POST",
       headers,
-      req ? JSON.stringify(req) : req
+      req ? JSON.stringify(req) : req,
     );
 
     console.log(`Fetching '${url}' with params '${JSON.stringify(params)}'`);
@@ -167,7 +167,7 @@ export class ClientCommunicator {
       throw new Error(
         `Client communicator ${params.method} failed:\n${
           (error as Error).message
-        }`
+        }`,
       );
     }
   }
@@ -179,7 +179,7 @@ export class ClientCommunicator {
   private getParams(
     method: string,
     headers?: Headers,
-    body?: BodyInit
+    body?: BodyInit,
   ): RequestInit {
     const params: RequestInit = { method: method };
 
@@ -215,7 +215,7 @@ export class ServerFacade {
   private clientCommunicator = new ClientCommunicator(this.SERVER_URL);
 
   public async getMoreFollowees(
-    request: PagedUserItemRequest
+    request: PagedUserItemRequest,
   ): Promise<[User[], boolean]> {
     const response = await this.clientCommunicator.doPost<
       PagedUserItemRequest,
@@ -251,7 +251,10 @@ Your client's network layer should reference **request** and **response** classe
 
 This section describes the automated tests you are to write.
 
-Make sure you verify that the results are correct, not just that a result is returned. For the purposes of this assignment, you may assume that the server is using FakeData (i.e. register will return Allen Anderson, getFollowerCount will always be greater than zero, etc.), even if it means your tests will stop working once FakeData is removed.
+Make sure you verify that the results are correct, not just that a result is returned.
+
+> [!NOTE]
+> For the purposes of this assignment, you may assume that the server is using FakeData (i.e. register will return Allen Anderson, getFollowerCount will always be greater than zero and less than 11, etc.), even if it means your tests will stop working once FakeData is removed.
 
 1. Using the Jest testing framework, write automated INTEGRATION tests to verify that your client-side Server Facade class correctly communicates with your server. Your test code can directly call the ServerFacade class (ie, no need to involve Services or Presenters). The methods of your ServerFacade should be async so your tests will need to await the results of calling ServerFacade methods before testing expectations. Test the following features:
    - Register
