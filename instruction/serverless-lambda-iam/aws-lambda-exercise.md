@@ -48,7 +48,7 @@ The AWS credentials are configured on the computer.  This should have been done 
     1. Select “Functions” on the left side of the Lambda screen
     1. Click the “Create Function” button in the top-right corner
     1. Give your function a name (e.g., send_email)
-    1. As your function’s Runtime select “Node.js 20.x” if it is not selected by default.
+    1. As your function’s Runtime select “Node.js 26.x” if it is not selected by default.
     1. Under Permissions, click “Change default execution role”
     1. Under “Execution role”, select “Use an existing role”
     1. In the “Existing role” drop-down, select the name of the IAM role that you created in a previous step (e.g., cs340lambda)
@@ -69,7 +69,7 @@ The AWS credentials are configured on the computer.  This should have been done 
         - Click Create Layer.
         - Give your layer a name (e.g. sesExerciseDependencies)
         - Upload the zipped nodejs file.
-        - Select Node.js 20.x as a Compatible Runtime.
+        - Select Node.js 26.x as a Compatible Runtime.
         - Click Create.
     - Connect the lambda layer to the lambda.
         - Within the lambda that you created previously, scroll down to the layers section.
