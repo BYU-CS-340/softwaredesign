@@ -116,7 +116,7 @@ You have already configured your AWS credentials on your computer.  This should 
         1. Select “Functions” on the left side of the Lambda screen
         1. Click “Create Function” button
         1. Give your function a name (e.g., queue_processor)
-        1. Select “Node.js 20.x” as your function's runtime
+        1. Select “Node.js 26.x” as your function's runtime
         1. Under Permissions, expand "Change default execution role"
         1. Select “Use an existing role” and select the IAM role you configured earlier (e.g., cs340lambda)
         1. Click the “Create function” button. 
