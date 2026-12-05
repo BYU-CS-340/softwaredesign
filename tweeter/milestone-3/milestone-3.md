@@ -296,7 +296,7 @@ Create and submit the documents described in [Milestone 3: Documents](./mileston
 
 ## Passoff
 
-Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy)
+Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy).
 
 The TAs will also check your git history against the [Git Requirements](../../syllabus/syllabus.md#git-requirements).
 

@@ -95,7 +95,7 @@ Please submit your [attribution log](../milestone-3/milestone-3.md) to the Miles
 
 ## Passoff
 
-Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy)
+Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy).
 
 The TAs will also check your git history against the [Git Requirements](../../syllabus/syllabus.md#git-requirements).
 
