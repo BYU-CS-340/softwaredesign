@@ -10,8 +10,6 @@
 >
 > If you haven't read Dr Wilkerson's AI Programming paper, please read it [here](../../instruction/ai-programming/ai-programming.md)!
 >
-> Set up your private GitHub repository as described in the [Git Requirements](../../syllabus/syllabus.md#git-requirements).
->
 > We also expect you to fill out an attribution log (Read Dr Wilkerson's AI Programming paper) throughout the process of AI's contributions.
 >
 > Before starting work on Milestone 3, make sure you have taken care of all things above!

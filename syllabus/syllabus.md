@@ -61,19 +61,23 @@ This late policy does not apply to quizzes. Quizzes may not be taken late becaus
 
 ## Git Requirements
 
-These requirements apply to **Milestones 3, 4A, and 4B**. During each passoff, the TAs will look at your git history to check that you met them.
+These requirements apply to **all milestones**. During each passoff, the TAs will look at your git history to check that you met them.
 
-- **Use a private GitHub repository.** Before you start Milestone 3, if your code isn't in a git repository yet, create a new private repository on GitHub, then follow the steps GitHub suggests to connect the code on your machine to it.
+- **Use a private GitHub repository.** Before you start Milestone 1, create a new private repository on GitHub, follow the steps GitHub suggests to clone it on your machine, then unzip, commit, and push the starter code.
 - **Commit in small increments.** Work should be committed a little at a time as you go, such as after finishing one function or test.
 - **Spread your work out.** Your commits for each milestone should be spaced out over at least 3-5 days.
 - **Make your commits substantial.** A substantial commit is more than just adding white space or comments.
 - **Have enough commits.** The number of substantial commits required depends on the milestone:
 
-| Milestone | Substantial commits required |
-| :-------- | :--------------------------- |
-| 3         | At least 20                  |
-| 4A        | At least 20                  |
-| 4B        | No specific number           |
+| Milestone | Substantial commits required                 |
+| :-------- | :------------------------------------------- |
+| 1         | At least 10 (not including the starter code) |
+| 2A        | At least 15                                  |
+| 2B        | At least 10                                  |
+| 2C        | At least 8                                   |
+| 3         | At least 20                                  |
+| 4A        | At least 20                                  |
+| 4B        | No specific number                           |
 
 If you do not have the required number of substantial commits, you will have to meet with your professor for an oral interview on your code. Make sure you understand all the code you submit; you will need to be able to explain it during the passoff.
 
