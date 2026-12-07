@@ -2,6 +2,9 @@
 
 > **AI usage for this milestone is Level 1 — Reference** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), the course default: AI helps you learn, but it never sees your work.
 
+> [!IMPORTANT]
+> **Git requirements:** This milestone has git requirements that are checked at the passoff. Read the **[Git Requirements in the syllabus](../../syllabus/syllabus.md#git-requirements)** before you start.
+
 For this milestone you will write tests to test some of the presenters and some of the components of your Tweeter application. In practice, you should write many more tests than we are requiring in this assignment.
 
 ## Testing Configuration
@@ -79,7 +82,9 @@ Create and submit the document described in [Milestone 2 Part C: Documents](./mi
 
 ## Passoff
 
-Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy)
+Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy).
+
+The TAs will also check your git history against the [Git Requirements](../../syllabus/syllabus.md#git-requirements).
 
 ## Rubric
 
