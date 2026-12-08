@@ -40,7 +40,6 @@ npm is already installed on your computer.
 
 You can setup a standalone Typescript program for debugging in VS Code by following these steps:
 
-1. Build your code first with npx tsc -p tsconfig.json
 1. Select Run -> Start Debugging
 1. Under "Run and Debug", click "create a launch.json file"
 1. Replace the contents of the launch.json file with the following:
@@ -51,9 +50,8 @@ You can setup a standalone Typescript program for debugging in VS Code by follow
        {
          "type": "node",
          "request": "launch",
-         "name": "Debug Main",
-         "program": "${workspaceFolder}/dist/Main.js",
-         "outFiles": ["${workspaceFolder}/dist/**/*.js"],
+         "name": "Debug <Name of Program>",
+         "program": "${workspaceFolder}/src/<File to Execute>.ts",
          "sourceMaps": true
        }
      ]
