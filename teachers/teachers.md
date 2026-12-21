@@ -1,12 +1,13 @@
 # Instructor Information
 
 ## Cole Lyman
+![Cole Lyman](cole-lyman.jpg)
 |       |      |
 |:------|:-----|
-| Email | TBD |
-| Phone | TBD |
-| Office | TBD |
-| Office Hours | TBD |
+| Email | cole.lyman@byu.edu |
+| Phone | |
+| Office | |
+| Office Hours | By Appointment |
 
 ## Dr. Jonathan Sillito
 ![Dr. Jonathan Sillito](jonathan-sillito.jpg)
