@@ -12,13 +12,15 @@ For this exercise, you will be creating a class diagram, as described in the pre
 
 A food delivery application lets customers order food from a restaurant's menu. Read the description carefully. It tells you everything you need to know about each class and how the classes are related, but it does not tell you which UML relationship to use. Deciding that is part of the exercise.
 
-### Menu items
+### Menus and menu items
 
-A **MenuItem** represents one item on a restaurant's menu. It has a name (string) and a price (number), and a public `getPrice()` method that returns the price. Menu items are created when the restaurant sets up its menu. They exist whether or not anyone ever orders them.
+A **MenuItem** represents one food item a restaurant sells. It has a name (string) and a price (number), and a public `getPrice()` method that returns the price.
+
+A **Menu** (e.g., "Lunch" or "Dinner") has a name (string) and public `addItem(item: MenuItem)` and `removeItem(item: MenuItem)` methods. The restaurant creates its menu items first, and then adds existing menu items to its menus. A menu keeps a list of its menu items, but a menu item does not know which menus it is on. Every menu contains at least one menu item. The same menu item may appear on any number of menus (e.g., a salad on both the lunch and dinner menus), or on no menu at all while it is temporarily unavailable. Removing an item from a menu, or deleting a menu entirely, does not delete the menu item.
 
 ### Customers
 
-A **Customer** has a name, an email address, and a phone number (all strings). A customer can mark any number of menu items as favorites by calling the public `addFavorite(item: MenuItem)` method. The customer keeps a list of their favorite menu items, but a menu item does not know which customers have marked it as a favorite.
+A **Customer** has a name, an email address, and a phone number (all strings).
 
 ### Payment methods
 
@@ -77,19 +79,22 @@ Use only the following kinds of relationships. Choose the correct one for each p
 | Generalization (inheritance) | Solid line with a hollow (unfilled) triangle pointing to the superclass | A class extends another class |
 | Realization (interface implementation) | Dashed line with a hollow (unfilled) triangle pointing to the interface | A class implements an interface |
 | Composition | Solid line with a filled diamond on the "whole" end | The "whole" creates and owns the "part"; the part belongs to only one whole, is never shared or transferred, and is deleted with the whole |
-| Association | Solid line, with an open arrowhead on one end if it can be navigated in only one direction (a directed association) | One class has a reference to another class, and composition does not apply. **Delegation**, where one class keeps a reference to another class so that it can call that class's methods to do part of its work, is shown as a directed association pointing toward the class being delegated to. |
+| Aggregation | Solid line with a hollow (unfilled) diamond on the "whole" end | The "part" is a subpart of the "whole," but it exists independently of the whole: it can be shared by more than one whole, and it is not deleted when it is removed from the whole or when the whole is deleted |
+| Association | Solid line, with an open arrowhead on one end if it can be navigated in only one direction (a directed association) | One class has a reference to another class, and neither composition nor aggregation applies. **Delegation**, where one class keeps a reference to another class so that it can call that class's methods to do part of its work, is shown as a directed association pointing toward the class being delegated to. |
 
-- Do not use aggregation (the hollow diamond). Decide between composition and association.
+- Pay particular attention to the difference between composition and aggregation. Both describe a whole made up of parts; the description tells you how the parts are created, shared, and deleted, which determines which one to use.
+- Compositions and aggregations do not need arrowheads.
 - Do not show dependencies (dashed arrows), constraints, or notes.
 
 ### Labels (association names)
 
-- **Name every association that is not a delegation**, using a short verb phrase that reads correctly as a sentence (e.g., the "Child / Mother / has" association on the "Associations" slide reads "Mother has Child"). If the name reads from right to left or bottom to top, add a small arrow next to the name to show which way to read it.
-- Do not name delegation associations, compositions, generalizations, or realizations.
+- **Name every association, including delegations**, using a short verb phrase that reads correctly as a sentence (e.g., the "Child / Mother / has" association on the "Associations" slide reads "Mother has Child"). If the name reads from right to left or bottom to top, add a small arrow next to the name to show which way to read it.
+- Do not name whole/part relationships (compositions and aggregations), generalizations, or realizations. The diamond or triangle already tells the reader what the relationship means.
 
 ### Multiplicity (cardinality)
 
 - **Associations (including delegations):** show a multiplicity on **both** ends.
+- **Aggregations:** show a multiplicity on **both** ends (see the Company / Person example on the "Aggregation/Composition" slide).
 - **Compositions:** show a multiplicity on the "part" end only. Leave the diamond end blank. It is always 1 (see the "Aggregation/Composition" slide).
 - **Generalizations and realizations:** no multiplicities.
 - Use the standard forms: `1`, `0..1`, `*` (or `0..*`), and `1..*`. Determine each multiplicity from the description. For example, an order "must contain at least one item," which is `1..*`, not `*`.
