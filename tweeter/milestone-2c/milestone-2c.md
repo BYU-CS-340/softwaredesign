@@ -1,6 +1,6 @@
 # Project Milestone 2 Part C: Automated Testing
 
-> **AI usage for this milestone is Level 1 — Reference** (see the [AI Usage Level Definitions](https://claude.ai/public/artifacts/b1e35a55-f03f-4120-ba4f-b83a1ee3fc83)), the course default: AI helps you learn, but it never sees your work.
+> **AI usage for this milestone is Level 1 — Reference** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), the course default: AI helps you learn, but it never sees your work.
 
 For this milestone you will write tests to test some of the presenters and some of the components of your Tweeter application. In practice, you should write many more tests than we are requiring in this assignment.
 
@@ -75,13 +75,11 @@ In a beforeAll function of your test, specify the values the hook returns like t
 
 ## Milestone Report
 
-Create and submit the document described in [Milestone 2 Part C: Documents](./milestone-2c-docs.md).
+Create and submit the document described in [Milestone 2 Part C: Documents](./milestone-2c-docs.md). This document can be submitted before or after the passoff.
 
 ## Passoff
 
-- **Pass off your project with a TA by the due date at the end of TA hours (you must be in the pass off queue 1 hour before the end of TA hours to guarantee pass off)**
-- You can only passoff once.
-- If you passoff before the passoff day, you will get an additional 4% of extra credit in this assignment
+Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy)
 
 ## Rubric
 

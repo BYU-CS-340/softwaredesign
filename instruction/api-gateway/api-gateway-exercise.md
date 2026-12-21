@@ -1,6 +1,6 @@
 # API Gateway Exercise
 
-> **AI usage for this assignment is Level 1 — Reference** (see the [AI Usage Level Definitions](https://claude.ai/public/artifacts/b1e35a55-f03f-4120-ba4f-b83a1ee3fc83)), the course default: AI helps you learn, but it never sees your work.
+> **AI usage for this assignment is Level 1 — Reference** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), the course default: AI helps you learn, but it never sees your work.
 
 In this exercise you will:
 
@@ -81,7 +81,7 @@ The Lambda/IAM exercise has been completed.
 1. Do an external test of the /sendemail endpoint.
     - Using Curl, Postman, or an equivalent tool, call the web API from outside the AWS environment.  Curl is a command-line program that constructs and sends HTTP requests. Postman is a GUI-based tool that does the same thing.  It supports command-line or GUI.
     - To use Curl, do the following:
-        - Try running the "curl" command in a shell.  If not installed, download it from https://curl.haxx.se/download.htmlLinks to an external site.
+        - Try running the "curl" command in a shell.  If not installed, download it from https://curl.haxx.se/download.html
         - Put the request body to send into a text file, e.g., data.txt
         - Run the following curl command to call the web API:
             ```

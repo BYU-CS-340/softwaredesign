@@ -1,6 +1,6 @@
 # Project Milestone 3: Documents
 
-> **AI usage for this milestone is Level 3 — Partner** (see the [AI Usage Level Definitions](https://claude.ai/public/artifacts/b1e35a55-f03f-4120-ba4f-b83a1ee3fc83)), an exception to the course default of Level 1.
+> **AI usage for this milestone is Level 3 — Partner** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), an exception to the course default of Level 1.
 
 As part of Milestone 3 you were required to create your Tweeter Web API in AWS API Gateway and provide documentation for each Web API endpoint. For this assignment you will submit your API documentation. As a reminder, here is the relevant part of the Milestone 3 specification:
 
@@ -40,6 +40,7 @@ This list includes about half of the necessary endpoints. You will need to figur
   - Keep in mind that the asynchronous nature shown in the 2C diagram will still be present.
   - Don't forget to include how the API Gateway bridges the gap between your Client and Server objects
   - This diagram should start with the submitPost() call on your PostStatus component, and end with a displayInfoMessage() call on the component's listener.
+- Submit to Canvas your AI attribution log outlining what AI did to help you finish the milestone.
 
 ## Rubric
 

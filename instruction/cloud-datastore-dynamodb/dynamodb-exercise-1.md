@@ -1,6 +1,6 @@
 # DynamoDB Exercise Part 1
 
-> **AI usage for this assignment is Level 1 — Reference** (see the [AI Usage Level Definitions](https://claude.ai/public/artifacts/b1e35a55-f03f-4120-ba4f-b83a1ee3fc83)), the course default: AI helps you learn, but it never sees your work.
+> **AI usage for this assignment is Level 1 — Reference** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), the course default: AI helps you learn, but it never sees your work.
   
 In this exercise, you will:
 
@@ -49,7 +49,7 @@ This Primary Key lets you query the index by "followee_handle" and sort the resu
 You may use these resources for reference:
 - [Visitor Sample Code](https://github.com/BYU-CS-340/dynamodb-samples-typescript.git) from class
 - [DynamoDB documentation](https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/client/dynamodb/) for how to put, get, update, and delete items
-- [AWS JavaScript SKD documentation](https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/)
+- [AWS JavaScript SDK documentation](https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/)
 
 
 <br>

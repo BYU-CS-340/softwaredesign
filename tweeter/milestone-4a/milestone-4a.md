@@ -1,6 +1,6 @@
 # Project Milestone 4 Part A: Data Access Layer
 
-> **AI usage for this milestone is Level 3 — Partner** (see the [AI Usage Level Definitions](https://claude.ai/public/artifacts/b1e35a55-f03f-4120-ba4f-b83a1ee3fc83)), an exception to the course default of Level 1.
+> **AI usage for this milestone is Level 3 — Partner** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), an exception to the course default of Level 1.
 
 In this milestone you will implement the rest of your server and complete all of the functionality described in the Course Project overview, including the requirements for authentication tokens and the handling of passwords, using DynamoDB to persist data rather than using hard-coded dummy data, and uploading user profile images to S3.
 
@@ -86,15 +86,15 @@ Permissions -> Object Ownership needs to allow ACLs.
 
 Make sure that your register lambda also has full access to S3 by going to configuration->permissions and viewing the lambda role.
 
-## Passoff
-
-- **Pass off your project with a TA by the due date at the end of TA hours (you must be in the pass off queue 1 hour before the end of TA hours to guarantee pass off)**
-- You can only passoff once.
-- If you passoff before the passoff day, you will get an additional 4% of extra credit in this assignment
-
 ## Submission
 
-You do not need to submit any files for this milestone, just passoff with a TA before the due date as stated above.
+Please submit your [attribution log](../milestone-3/milestone-3.md) to the Milestone 4A Documents assignment on Canvas before doing the Passoff.
+
+## Passoff
+
+Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy)
+
+Remember to have at least 20 [substantial commits](../milestone-3/milestone-3.md#passoff) before the passoff.
 
 ## Debugging
 

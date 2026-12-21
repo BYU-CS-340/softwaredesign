@@ -1,6 +1,6 @@
 # Project Milestone 4 Part B: Scalable Status Processing
 
-> **AI usage for this milestone is Level 3 — Partner** (see the [AI Usage Level Definitions](https://claude.ai/public/artifacts/b1e35a55-f03f-4120-ba4f-b83a1ee3fc83)), an exception to the course default of Level 1.
+> **AI usage for this milestone is Level 3 — Partner** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), an exception to the course default of Level 1.
 
 In this milestone you will implement the rest of your server and complete all of the functionality described in the [Course Project](../project-overview/tweeter.md) overview, including the requirements for authentication tokens and the handling of passwords, using DynamoDB to persist data rather than using hard-coded dummy data, and uploading user profile images to S3.
 
@@ -69,11 +69,17 @@ Ideally, test cases will work as you add features. In Milestone 3, you created t
 
 [Some gotchas for AWS and tips to avoid getting charged $$$](../project-overview/aws-account.md)
 
+## Submission
+
+Please submit your [attribution log](../milestone-3/milestone-3.md) to the Milestone 4B Documents assignment on Canvas before doing the Passoff.
+
 ## Passoff
 
-- **Pass off your project with a TA by the due date at the end of TA hours (you must be in the pass off queue 1 hour before the end of TA hours to guarantee pass off)**
-- You can only passoff once.
-- If you passoff before the passoff day, you will get an additional 4% of extra credit in this assignment
+Before the passoff, please submit your attribution log to the Milestone 4B Documents assignment.
+
+Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy)
+
+Since this milestone is a bit smaller than 3 and 4A, we won't require a specific number of [substantial commits](../milestone-3/milestone-3.md#passoff), but during the passoff, the TAs will look at your git history, and we expect the work to be done in small increments just like those other milestones.
 
 ## Debugging
 
