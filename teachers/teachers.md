@@ -1,13 +1,12 @@
 # Instructor Information
 
-## Dr. Ken Rodham
-![Dr. Ken Rodham](ken-rodham.jpg)
+## Cole Lyman
 |       |      |
 |:------|:-----|
-| Email | rodham@cs.byu.edu |
-| Phone | (801) 422-0271 |
-| Office | 3324 TMCB |
-| Office Hours | By Appointment |
+| Email | TBD |
+| Phone | TBD |
+| Office | TBD |
+| Office Hours | TBD |
 
 ## Dr. Jonathan Sillito
 ![Dr. Jonathan Sillito](jonathan-sillito.jpg)

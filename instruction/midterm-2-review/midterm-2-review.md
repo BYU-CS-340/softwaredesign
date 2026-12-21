@@ -1,9 +1,9 @@
 # MIDTERM 2 - Preparation Help
 
 - Taken in the testing center
-    - Thursday, October 29th 8:00 am - Tuesday, November 3rd.
-        - Checkout closes at 9 pm on November 3rd with tests collected at 10 pm
-    - Late fees start on Tuesday, November 3rd at 8:00 am
+    - Friday, March 5th 8:00 am - Thursday, March 11th.
+        - Checkout closes at 9 pm on March 11th with tests collected at 10 pm
+    - Late fees start on Thursday, March 11th at 8:00 am
 - Question types: T/F, M/C and open-ended essay questions
     - Enter T/F and M/C answers on bubble sheet
     - Write open-ended essay answers on the exam 
