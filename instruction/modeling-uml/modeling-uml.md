@@ -23,5 +23,5 @@ Modeling and UML Quiz
 
 ## Exercises
 
-- [UML Sequence Diagram Exercise](./uml-sequence-diagram-exercise.md)
 - [UML Class Diagram Exercise](./uml-class-diagram-exercise.md)
+- [UML Sequence Diagram Exercise](./uml-sequence-diagram-exercise.md)
