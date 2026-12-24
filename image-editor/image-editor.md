@@ -107,7 +107,7 @@ When you are confident that your TypeScript Image Editor is working, submit the 
   Translates each filter method from Java to TypeScript [8 points]  
    _For each method:_
   - Full Points : All images match their key image [2 points]
-  - Partial Points : Some images match / Incorrect arithmatic [1.5 points]
+  - Partial Points : Some images match / Incorrect arithmatic [0.5 - 1.5 points]
   - No Points : No images match / Missing method [0 points]
 - _Classes_ - Maintain the structure of the Java ImageEditor by using classes and keeping methods within their speicified class [2 points]
   - `ImageEditor` [0.5 points]
@@ -115,4 +115,4 @@ When you are confident that your TypeScript Image Editor is working, submit the 
   - `Color` [0.5 points]
   - Methods are defined inside classes [0.5 points]
 - _Functionality_ - Runs the same as the Java implementation
-  - Broken functionality (Not Including Filter Methods) [-0.5 points]
+  - Broken functionality (Not Including Filter Methods) [-0.5 points per broken funciton]
