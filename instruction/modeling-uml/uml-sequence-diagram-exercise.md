@@ -12,15 +12,33 @@ Fortunately, there are plenty of diagramming applications out there that you can
 
 ## Description
 
-A music player application has an abstract MusicPlayer class with several concrete subclasses including a FavoritesPlayer class. The MusicPlayer class has a method, playSongs(List<String> songNames), that loops over a list of song names, calling a MusicDatabase class' getSong(String songName) method which loads a single song from a database, then returns a Song which is used by the MusicPlayer class to play the song to the user. Each song is played (by calling the playSong(Song) method) within this same loop, before any other songs are loaded from the database. The FavoritesPlayer class inherits from MusicPlayer, and has an additional method, playFavorites(), which calls its superclass' playSongs method, passing it a previously stored list of song names.
+This exercise uses the same food delivery application as the [UML Class Diagram Exercise](./uml-class-diagram-exercise.md). Everything you need for this exercise is described below, so you do not need your class diagram to complete it.
 
-![Music Player](./music-player.png)
+A customer has filled an **Order** with several **OrderItem** objects. Each OrderItem refers to the **MenuItem** that was ordered. The customer is paying for this order with a **GiftCard** (a concrete subclass of the abstract **PaymentMethod** class), and the application sends notifications using an **EmailNotifier** (a class that implements the **Notifier** interface). The Order has references to its customer, its payment method, and its notifier.
+
+When the customer calls the Order's `submit(): boolean` method, the following happens:
+
+1. The Order calls its own `getTotal(): number` method to compute the order total.
+   - `getTotal()` loops over the order's items, calling `getSubtotal(): number` on each OrderItem.
+   - Each OrderItem's `getSubtotal()` method calls `getPrice(): number` on its MenuItem.
+2. The Order calls `charge(amount: number): boolean` on its payment method, passing it the order total. `charge` returns a boolean indicating whether the charge succeeded.
+3. If the charge succeeded, the Order calls `notify(customer: Customer, message: string): void` on its notifier, passing the customer and a message.
+4. `submit()` returns a boolean indicating whether the order was successfully submitted.
+
+For this exercise, you only need to diagram the success case, where the charge succeeds.
 
 ## Sequence Diagram
 
-Using software such as draw.io or Lucidchart, create a Sequence Diagram showing what happens when the user calls playFavorites() on the FavoritesPlayer class. Show lifelines, messages, activations (including self-activations, if any), and interaction frames where applicable.
+Using software such as draw.io or Lucidchart, create a Sequence Diagram showing what happens when the customer calls `submit()` on the Order. Follow the [sequence diagram style guide](./sequence-diagram-style-guide.md), and in particular:
 
-[We've written a style guide to help you here.](./sequence-diagram-style-guide.md)
+- Start with a found message (an arrow with a black circle on its left end) calling `submit()` on the Order. You do not need to show the customer as an actor.
+- Show a lifeline for each object that has a method called on it. Use the concrete classes of the objects involved, not abstract classes or interfaces (see "Abstract classes and Interfaces" in the style guide).
+- Show an activation for every method call, including a stacked activation for any method an object calls on itself.
+- Show method arguments using their data types (e.g., `charge(number)`).
+- Show return messages, with the type of value returned where there is one. See the [UML Sequence Diagram Return Value Styles](https://drive.google.com/file/d/16QJ60qM_aZ1j6kdPb2ehrAYHGVQje--o/view?usp=sharing) notes.
+- Use a **loop interaction frame** for the part of the sequence that repeats, with a guard that says what it loops over. Use a single lifeline to represent all of the OrderItems (and another for their MenuItems) inside the loop.
+- Show only the success case. Do not show what happens when the charge fails, and do not use an interaction frame for the success/failure condition.
+- Do not show a lifeline for the Customer object. It is only passed as an argument, so no methods are called on it.
 
 ## Submission
 

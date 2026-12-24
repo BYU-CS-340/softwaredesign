@@ -1,10 +1,10 @@
 # FINAL EXAM - Preparation Help
 
-- Taken in the testing center during exam week
+- Taken in class on the date and time scheduled for this class in the [university final exam schedule](https://enrollment.byu.edu/registrar/final-exams)
 - 25 Questions: 8 T/F (worth 2 points each),  13 M/C (worth 4 points each) and 4 open-ended essay questions (worth 8 points each)
     - Answer T/F and M/C questions on the provided bubble-sheet
     - Write open-ended essay answers in the exam booklet
-- Time limit: No time limit (but plan for 2 - 3 hours and be aware of testing center closing time)
+- Time limit: The exam must be completed within the scheduled 3 hour time slot
 - Scratch paper is allowed but you must bring your own
 - Do not write your actual exam question answers on scratch paper
 - If there is code in a question, it will be in TypeScript. If you are to write code for a response, it is expected to be in TypeScript
