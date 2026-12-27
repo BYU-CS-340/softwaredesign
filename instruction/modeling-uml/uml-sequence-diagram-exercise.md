@@ -4,6 +4,8 @@
   
 Complete the following exercise using software such as [Lucidchart](https://www.lucidchart.com/) and submit your work on Canvas.
 
+For common questions, see the [UML FAQ](./uml-faq.md).
+
 ## Diagram Software
 
 For this exercise, you will be creating a sequence diagram, as described in the pre-class readings. Drawing a diagram on paper or a whiteboard can be a great way to help you visualize your application and understand its architecture, but when you present your diagram to others, hand-drawn is not usually what you want; it looks sloppy and unprofessional. Using image editing software (e.g., Microsoft Paint, Photoshop, Gimp) is usually even worse.

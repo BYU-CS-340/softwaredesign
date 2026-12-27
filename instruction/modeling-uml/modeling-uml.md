@@ -2,7 +2,7 @@
 
 ## Pre-class Preparation
 
-On O'Reilly Books Online, read the following chapters from the book *“UML Distilled: A Brief Guide to the Standard Object Modeling Language, Third Edition”* by Martin Fowler
+On O'Reilly Books Online, read the following chapters from the book _“UML Distilled: A Brief Guide to the Standard Object Modeling Language, Third Edition”_ by Martin Fowler
 
 Note: You will probably need to log in to BYU's O'Reilly Books Online subscription from the BYU Library site before these links will give full access to the chapters. This link will help you find the service on the [library site](https://dbs.lib.byu.edu/safari-tech-books).
 
@@ -25,3 +25,5 @@ Modeling and UML Quiz
 
 - [UML Class Diagram Exercise](./uml-class-diagram-exercise.md)
 - [UML Sequence Diagram Exercise](./uml-sequence-diagram-exercise.md)
+
+## [UML FAQ](./uml-faq.md)

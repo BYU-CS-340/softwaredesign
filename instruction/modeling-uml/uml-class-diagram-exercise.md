@@ -4,6 +4,8 @@
 
 Complete the following exercise using software such as [Lucidchart](https://www.lucidchart.com/) or [draw.io](https://app.diagrams.net/) and submit your work on Canvas.
 
+For common questions, see the [UML FAQ](./uml-faq.md).
+
 ## Diagram Software
 
 For this exercise, you will be creating a class diagram, as described in the pre-class readings and the [UML Class Diagrams slides](https://docs.google.com/presentation/d/1FQBFRrd0z07_yPDfjrGT_HD3C_p1uASdIZWyRa4Vefo/edit?usp=sharing). Use diagramming software rather than drawing by hand or using image editing software. If you don't know what to use, we recommend [Lucidchart](https://www.lucidchart.com/) or [draw.io](https://app.diagrams.net/). Draw.io is free, and you can [set up a free Lucid student account](https://help.lucid.co/hc/en-us/articles/360049831771-Sign-up-for-a-free-Educational-account) to get access to all of the features you will need for this class. Both tools include a UML shape library.
