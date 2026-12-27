@@ -80,4 +80,4 @@ Object.defineProperty(appNavbarPresenter, "service", {
 });
 ```
 
-This defines the getter for the service explicitly so that it can be overrided / mocked so the child class can actually return the mockedService that we want for the test.
+This defines the getter for the service explicitly so that it can be overridden or mocked so the child class can actually return the mockedService that we want for the test.

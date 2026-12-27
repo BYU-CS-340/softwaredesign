@@ -109,7 +109,7 @@ When you are confident that your TypeScript Image Editor is working, submit the 
   - Full Points : All images match their key image [2 points]
   - Partial Points : Some images match / Incorrect arithmatic [0.5 - 1.5 points]
   - No Points : No images match / Missing method [0 points]
-- _Classes_ - Maintain the structure of the Java ImageEditor by using classes and keeping methods within their speicified class [2 points]
+- _Classes_ - Maintain the structure of the Java ImageEditor by using classes and keeping methods within their specified class [2 points]
   - `ImageEditor` [0.5 points]
   - `Image` [0.5 points]
   - `Color` [0.5 points]

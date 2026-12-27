@@ -87,17 +87,17 @@ There are instructions on how to do this [HERE](./dynamodb-batch-write-example.m
 While there are other ways to meet the speed requirements, we recommend using two SQS Queues and adding some Lambdas.  Doing this will help by utilizing the interaction between the Queues and Lambdas.  For each item at the head of the Queue, a new instance of the Lambda will be "spun up" to process it (up to some limiting count of instances).
 The PostHandler just deposits posts in the PostQ, and then lies to the client that the job was done.  The FollowFetcher retrieves a list of all of the posting user's followers, chops the list into "jobs", and then puts each job in, you guessed it, the JobQ.  The JobHandler then shoves the posts into each follower's Feed.
 
-![Diagram describing the relationship between Lamdas, SQS Queues, DAOs, and the Database](./back-end-architecture.png)
+![Diagram describing the relationship between Lambdas, SQS Queues, DAOs, and the Database](./back-end-architecture.png)
 
-### Thoroughput exceeded, dynamodb throttled
+### Throughput exceeded, DynamoDB throttled
 
-If there are too many concurrent lambdas, the 100wcu on the feed table may be exceeded. Calculate how many concurrent lambdas there are, and how many items are being written at a time. If there are 100 lambdas batchwriting 25 items at the same time, this may exceed the WCU.
+If there are too many concurrent lambdas, the 100 WCU on the feed table may be exceeded. Calculate how many concurrent lambdas there are, and how many items are being written at a time. If there are 100 lambdas batch writing 25 items at the same time, this may exceed the WCU.
 
-Note that by default (this setting can be changed in the lambda -> configurating -> Triggers section), one lambda can receive up to 10 messages from the queue. Thus, if 10 messages are sent to the queue each with 1,000 followers, it is possible that only one lambda will be called with all the items.
+Note that by default (this setting can be changed in the lambda -> configuration -> Triggers section), one lambda can receive up to 10 messages from the queue. Thus, if 10 messages are sent to the queue each with 1,000 followers, it is possible that only one lambda will be called with all the items.
 
 There is a setting for 'max concurrency' on the lambda trigger that limits the number of lambdas called at one time by the queue. This can be found by going to lambda -> configuration -> Triggers, checking the box for the trigger and clicking edit.
 
-If thoroughput is exceeded, make sure to purge the queues of messages. Otherwise lambdas will continue running, timeout and get sent back to the queue, and get called again in a loop. They will thus continue to throttle the table.
+If throughput is exceeded, make sure to purge the queues of messages. Otherwise lambdas will continue running, timeout and get sent back to the queue, and get called again in a loop. They will thus continue to throttle the table.
 
 When purging the queue, it does not get rid of lambdas currently in deployment, so don't be surprised if some lambdas still run after purging the queue. To purge the queue entirely, you may need to disable the lambda trigger, wait for however long the lambda timeout is, and then purge the queue.
 

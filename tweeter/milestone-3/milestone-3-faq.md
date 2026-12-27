@@ -57,7 +57,7 @@ By far the largest issue here is that AWS does NOT look at your field names when
 
 ### The fromJson functions are reading values as undefined or null
 
-Make sure that JSON.stringify is not called on a value that is already a string. If an event comes into the server, the event itself will be of type Object, but some of the subfields, such as event.lastUser, may come in unexpectedly as strings even if typescript demands it be of type User. Calling JSON.stringify on event.lastUser will thus make values unavailable to the fromJson function and is difficult to debug since the data looks like it is there correctly but is doubly stringified. The value can be typecast to string by calling (event.lastIUser as unknown as string).
+Make sure that JSON.stringify is not called on a value that is already a string. If an event comes into the server, the event itself will be of type Object, but some of the subfields, such as event.lastUser, may come in unexpectedly as strings even if TypeScript demands it be of type User. Calling JSON.stringify on event.lastUser will thus make values unavailable to the fromJson function and is difficult to debug since the data looks like it is there correctly but is doubly stringified. The value can be typecast to string by calling (event.lastUser as unknown as string).
 
 Even if typescript indicates that event.lastUser is of type User, it is not since custom types can't travel through the internet. Furthermore, since the code is transpiled to javascript before uploading to lambda, it does not do type-checking. To debug this, use 'console.log('typeof event.lastUser: ' + typeof event.lastUser), which will reveal that it is already of type string in spite of what typescript says.
 
