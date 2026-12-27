@@ -115,4 +115,4 @@ When you are confident that your TypeScript Image Editor is working, submit the 
   - `Color` [0.5 points]
   - Methods are defined inside classes [0.5 points]
 - _Functionality_ - Runs the same as the Java implementation
-  - Broken functionality (Not Including Filter Methods) [-0.5 points per broken funciton]
+  - Broken functionality (Not Including Filter Methods) [-0.5 points per broken function]

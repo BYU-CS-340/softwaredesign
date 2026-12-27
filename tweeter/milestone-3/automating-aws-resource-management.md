@@ -27,7 +27,7 @@ When you want to re-deploy your server code to AWS, run the following commands i
 
 1. Build your server code.
    - `npm run build`
-   - This will place the generated Javascript files in your project's `dist/` directory.
+   - This will place the generated JavaScript files in your project's `dist/` directory.
 2. Prepare your project for deployment to AWS.
    - `sam build`
 3. Deploy your project to AWS.

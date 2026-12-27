@@ -44,7 +44,7 @@ This Primary Key lets you query the index by "followee_handle" and sort the resu
     - `ts-node`
     - `@aws-sdk/lib-dynamodb`
 
-**Step 4. Write a Typescript DAO to put, get, update, and delete items in the `follows` table**
+**Step 4. Write a TypeScript DAO to put, get, update, and delete items in the `follows` table**
 
 You may use these resources for reference:
 - [Visitor Sample Code](https://github.com/BYU-CS-340/dynamodb-samples-typescript.git) from class

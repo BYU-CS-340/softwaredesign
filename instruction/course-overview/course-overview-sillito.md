@@ -11,7 +11,7 @@
 ## Course Overview
 - Will learn the craft/art of (object-oriented) design and development
     - [The Ten Design Commandments](../design-principles/ten-design-commandments.md)
-- Will program in Typescript
+- Will program in TypeScript
 - Will learn design patterns
     - Observer*
     - Model-View-Controller / Model-View-Presenter*
@@ -64,7 +64,7 @@ Notes
 
 Create a twitter clone, with:
 
-- A React/Typescript front-end (this is a refactoring exercise)
-- An AWS based back-end (in Typescript)
+- A React/TypeScript front-end (this is a refactoring exercise)
+- An AWS based back-end (in TypeScript)
 
 More details: [Course Project](../../tweeter/project-overview/tweeter.md)

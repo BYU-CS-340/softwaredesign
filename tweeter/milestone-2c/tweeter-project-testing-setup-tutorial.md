@@ -2,7 +2,7 @@
 
 ## Overview
 
-This tutorial will help you setup the Tweeter project to support testing of the code in all layers of the project, including the React components, by adding and configuring several testing libraries. Specifically, we will add ts-mockito to support mocking and React Testing Library to support testing React components. We will also configure Jest as the test runner and Babel to transpile the Typescript tests to Javascript so Jest can run them.
+This tutorial will help you setup the Tweeter project to support testing of the code in all layers of the project, including the React components, by adding and configuring several testing libraries. Specifically, we will add ts-mockito to support mocking and React Testing Library to support testing React components. We will also configure Jest as the test runner and Babel to transpile the TypeScript tests to JavaScript so Jest can run them.
 
 ## Dependencies
 

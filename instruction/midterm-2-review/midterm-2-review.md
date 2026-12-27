@@ -28,8 +28,8 @@ Topic: Code Reuse
     - Parameterization (e.g., Generic Types)
     - Implementation Inheritance
     - Composition/Delegation (wrapping)
-- Generic Programming with Typescript Generics
-    - Know how to write generic classes and methods using Typescript syntax.
+- Generic Programming with TypeScript Generics
+    - Know how to write generic classes and methods using TypeScript syntax.
 
 Topic: Open-Closed Principle
 - What should be open?

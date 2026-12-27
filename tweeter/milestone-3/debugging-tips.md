@@ -7,7 +7,7 @@ Debugging errors between the client and server can sometimes be difficult withou
 Although your server code will never be run on your own machine in production, you can still manually run it on your own machine, which will give you access to whatever tools are available in your IDE, notably the debugger. Your code can be run in one of two ways:
 
 1. Create unit tests. You will already be creating several tests for Milestone 3. However, these tests only directly run client-side code. It may benefit you to write additional unit tests in your tweeter-server directory that can directly call any back-end handlers or services you wish to test. The tests do not have to be robust. Their biggest benefit will be providing a way to directly run your server-side code.
-1. Run a file that calls the functions you wish to test. Typescript/javascript projects don't need main files; code in files can be directly run from top to bottom. You can create a new file, put any code you wish to run in it, and then run it using `npx ts-node src/my-file.ts` (this will transpile and run the code). For example, to run your LoginHandler, your file can be as simple as this:
+1. Run a file that calls the functions you wish to test. TypeScript and JavaScript projects don't need main files; code in files can be run from top to bottom. You can create a new file, put any code you wish to run in it, and then run it using `npx ts-node src/my-file.ts` (this will transpile and run the code). For example, to run your LoginHandler, your file can be as simple as this:
 
 ```typescript
 import { handler } from "./lambda/LoginHandler";

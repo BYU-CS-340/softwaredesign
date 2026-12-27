@@ -18,10 +18,10 @@ Midterm 1 covers the first third of the course, from the beginning of the semest
 
 *The following is a list of topics covered in this portion of the course with questions from quizzes and a few study tips.*
 
-Topic: Typescript
-- Review the key concepts covered in class about Typescript.
+Topic: TypeScript
+- Review the key concepts covered in class about TypeScript.
 - Understand the basic syntax.
-- Focus on how Typescript handles data types (variable and function types).
+- Focus on how TypeScript handles data types (variable and function types).
 
 Topic: React.js (as an approach to UI programming)
 - Review the key concepts that react.js is based on and the main facilities provided. Pay particular attention to those discussed/used in this course.

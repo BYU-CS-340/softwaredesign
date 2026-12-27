@@ -1,6 +1,6 @@
-# Standalone Typescript Project Setup Instructions
+# Standalone TypeScript Project Setup Instructions
 
-For a standalone Typescript project (one that will simply be executed from the command-line) you can simplify the project setup steps and run your Typescript code using ts-node (instead of node) without transpiling your code to Javascript.
+For a standalone TypeScript project (one that will simply be executed from the command-line) you can simplify the project setup steps and run your TypeScript code using ts-node (instead of node) without transpiling your code to JavaScript.
 
 ## Assumptions
 
@@ -32,13 +32,13 @@ npm is already installed on your computer.
 
 **Note:** If you do not include these steps, ts-node will use reasonable defaults when running your code.
 
-## Running Your Typescript Code
+## Running Your TypeScript Code
 
-`npx ts-node src/<Your Typescript File.ts>`
+`npx ts-node src/<Your TypeScript File.ts>`
 
 ## Debugging in VS Code
 
-You can setup a standalone Typescript program for debugging in VS Code by following these steps:
+You can set up a standalone TypeScript program for debugging in VS Code by following these steps:
 
 1. Select Run -> Start Debugging
 1. Under "Run and Debug", click "create a launch.json file"
@@ -61,4 +61,4 @@ You can setup a standalone Typescript program for debugging in VS Code by follow
       
 **Note:** Change the name attribute value to a name that describes your program and change <File to Execute> inside the "args" attribute value with the name of the file you want to debug.
 
-**Note:** You can have multiple configurations inside the configurations attribute array value. This is useful if your project contains multiple Typescript programs.
+**Note:** You can have multiple configurations inside the configurations attribute array value. This is useful if your project contains multiple TypeScript programs.
