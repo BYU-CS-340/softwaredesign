@@ -2,7 +2,7 @@
 
 # BYU **Software Design** `cs340`
 
-![cover](softwaredesigncover.png)
+![BYU Software Design: students designing with UML, layered architecture, design patterns, and serverless cloud services on campus](software-design-cover.png)
 
 ## Welcome
 
