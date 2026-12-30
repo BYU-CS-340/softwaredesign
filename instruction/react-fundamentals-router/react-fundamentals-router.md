@@ -6,7 +6,7 @@ Read the following chapters from Learning React, 2nd Edition (available from O'R
 
 React Fundamentals
 - Chapter 1: Welcome to React [6 pages]
-- Chapter 3: Functional Programming With Javascript [skim, you don't need to read it in-depth]
+- Chapter 3: Functional Programming With JavaScript [skim, you don't need to read it in-depth]
 - Chapter 4: How React Works [15 pages]
 - Chapter 5: React with JSX [27 pages]
 

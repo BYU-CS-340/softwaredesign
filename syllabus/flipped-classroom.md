@@ -12,7 +12,7 @@ In-class programming exercises will be used to provide concrete, hands-on experi
 
 ## Laptop
 
-A laptop computer will be needed to take quizzes and complete programming exercises, so be sure to bring your laptop to class every day. If you do not have a laptop of your own, you may rent one from the [BYU Office of Information Technology (OIT)](https://support.byu.edu/it?id=kb_article_view&sys_kb_id=40d008721baaa2108082ebd1b24bcb77). You will need to write and execute TypeScript programs using [Node.js]((https://nodejs.org/en/download)) on your laptop. Therefore, Node.js as well as your IDE of choice (e.g., [VS Code](https://code.visualstudio.com/download)) must be installed on your laptop.
+A laptop computer will be needed to take quizzes and complete programming exercises, so be sure to bring your laptop to class every day. If you do not have a laptop of your own, you may rent one from the [BYU Office of Information Technology (OIT)](https://support.byu.edu/it?id=kb_article_view&sys_kb_id=40d008721baaa2108082ebd1b24bcb77). You will need to write and execute TypeScript programs using [Node.js](https://nodejs.org/en/download) on your laptop. Therefore, Node.js as well as your IDE of choice (e.g., [VS Code](https://code.visualstudio.com/download)) must be installed on your laptop.
 
 ## Pre-class preparation
 

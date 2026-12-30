@@ -26,7 +26,7 @@ The content for this course can be accessed using the following links:
 
 - [Instructor Information](teachers/teachers.md) - Instructor contact information
 - [Syllabus](syllabus/syllabus.md) - Course syllabus and policies
-- Course schedule - [Dr. Rodham's sections (MW)](schedule/schedule-fall-2026-mw.md) | [Dr. Wilkerson's sections (TTh)](schedule/schedule-fall-2026-tth.md)
+- Course schedule - [Cole Lyman's sections (MW)](schedule/schedule-winter-2027-mw.md) | [Dr. Wilkerson's sections (TTh)](schedule/schedule-winter-2027-tth.md)
 - [TAs](tas/tas.md) - TA policies and schedule
 - [Instruction](instruction/instruction.md) - Pre-class preparation, Lecture slides/files/notes/videos, In-class exercises
 - [Image Editor](image-editor/image-editor.md) - Image Editor assignment specification

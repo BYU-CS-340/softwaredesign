@@ -91,4 +91,4 @@ At this point you should be pretty good at debugging your code, but don't forget
 
 - [15 pts] For implementing the specified automated tests.
 
-## [Milestone 4 FAQ](../milestone-4a//milestone-4-faq.md)
+## [Milestone 4 FAQ](../milestone-4a/milestone-4-faq.md)

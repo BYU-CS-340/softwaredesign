@@ -2,12 +2,12 @@
 
 > **AI usage for this assignment is Level 1 — Reference** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), the course default: AI helps you learn, but it never sees your work.
   
-Complete this exercise in Typescript.
+Complete this exercise in TypeScript.
 
 In this exercise you will:
 
 1. Write an AWS Lambda function that sends email messages using the AWS Simple Email Service (SES).
-1. Transpile the Typescript lambda code into Javascript.
+1. Transpile the TypeScript lambda code into JavaScript.
 1. Zip the lambda dependencies and create a lambda layer for the lambda.
 1. Create an AWS IAM role that provides your Lambda function the security permissions it requires.
 1. Deploy your Lambda function using your zip file and IAM role.
@@ -83,7 +83,7 @@ The AWS credentials are configured on the computer.  This should have been done 
     1. Below the Function Overview, select the "Test" tab
     1. An editor for Test Events should appear.  A test event is simply a JSON object that you will send to your Lambda function to see if it works.
     1. Specify a name for the test event (e.g., SendEmail)
-    1. Fill in the values for the following test JSON object.  Adjust the field names if they do not match the EmailRequest class created earlier. The JSON object’s attributes should start with lower-case letters.  (AWS will automatically deserialize the JSON object into an EmailRequest javascript object)
+    1. Fill in the values for the following test JSON object. Adjust the field names if they do not match the EmailRequest class created earlier. The JSON object’s attributes should start with lowercase letters. (AWS will automatically deserialize the JSON object into an EmailRequest JavaScript object.)
         ```
         {
         "to": "TODO: Add email.",

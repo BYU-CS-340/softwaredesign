@@ -1,9 +1,9 @@
 # MIDTERM 1 - Preparation Help
 
 - Taken in the testing center
-    - Monday, October 12th 8:00 am - Wednesday, October 14th.
-        - Checkout closes at 9 pm on October 14th with tests collected at 10 pm
-    - Late fees start on Wednesday, October 14th at 2:00 pm
+    - Wednesday, February 17th 8:00 am - Friday, February 19th.
+        - Checkout closes at 9 pm on February 19th with tests collected at 10 pm
+    - Late fees start on Friday, February 19th at 2:00 pm
 - Question types: T/F, M/C and open-ended essay questions
     - Enter T/F and M/C answers on bubble sheet
     - Write open-ended essay answers on the exam 
@@ -18,10 +18,10 @@ Midterm 1 covers the first third of the course, from the beginning of the semest
 
 *The following is a list of topics covered in this portion of the course with questions from quizzes and a few study tips.*
 
-Topic: Typescript
-- Review the key concepts covered in class about Typescript.
+Topic: TypeScript
+- Review the key concepts covered in class about TypeScript.
 - Understand the basic syntax.
-- Focus on how Typescript handles data types (variable and function types).
+- Focus on how TypeScript handles data types (variable and function types).
 
 Topic: React.js (as an approach to UI programming)
 - Review the key concepts that react.js is based on and the main facilities provided. Pay particular attention to those discussed/used in this course.

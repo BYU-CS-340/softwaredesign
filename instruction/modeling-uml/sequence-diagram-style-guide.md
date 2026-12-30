@@ -52,7 +52,7 @@ Method call lines should include the method name called by the left object on th
 
 ### Missing Method calls or Incorrect Sequence
 
-We expect you to be fairly detailed in your diagrams, as well as diagraming what happens in the program correctly. If you skip important method calls, Objects, or call Methods on incorrect Objects you will be docked points.
+We expect you to be fairly detailed in your diagrams, as well as diagramming what happens in the program correctly. If you skip important method calls, Objects, or call Methods on incorrect Objects you will be docked points.
 
 ### System Separation
 

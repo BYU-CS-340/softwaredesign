@@ -1,6 +1,6 @@
 # Midterm 2 Exam
   
-This exam will be taken in the testing center. It will be available starting at 8:00 am on Thursday, October 29th. It must be started by 9:00 pm on Tuesday, November 3rd. The testing center will charge a late fee for any exam taken on November 3rd.
+This exam will be taken in the testing center. It will be available starting at 8:00 am on Friday, March 5th. It must be started by 9:00 pm on Thursday, March 11th. The testing center will charge a late fee for any exam taken on March 11th.
 
 There is no time limit for the exam, but you should give yourself two to three hours to complete the exam.
 

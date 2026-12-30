@@ -11,7 +11,7 @@ Watch this [3-minute video](https://www.youtube.com/watch?v=eOBq__h4OJ4) that gi
 Use the following resources and/or AI to learn the following:
 
 - What is AWS Lambda?
-- How to setup an IAM security role for executing Lambda functions
+- How to set up an IAM security role for executing Lambda functions
 - How to create a Lambda function
 - How to write log messages from a Lambda function
 - How to test a Lambda function using a “test event”

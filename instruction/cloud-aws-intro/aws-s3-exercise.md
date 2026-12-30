@@ -10,12 +10,12 @@ You have already configured your AWS credentials on your computer.  This should 
 
 ## Steps
 
-- Create a new typescript project for this exercise
-    - **Note:** You can follow [these instructions](https://github.com/BYU-CS-340/softwaredesign/blob/main/instruction/typescript-fundamentals-1/standalone-typescript-project-setup-instructions.md) to setup a standalone TypeScript project
+- Create a new TypeScript project for this exercise.
+    - **Note:** You can follow [these instructions](https://github.com/BYU-CS-340/softwaredesign/blob/main/instruction/typescript-fundamentals-1/standalone-typescript-project-setup-instructions.md) to set up a standalone TypeScript project.
 - Install the AWS S3 SDK Client
     - Run `npm install @aws-sdk/client-s3`
     - Run `npm install @types/aws-sdk --save-dev`
-- Create a Typescript source file containing the following code:
+- Create a TypeScript source file containing the following code:
     ```
     import fs from "fs";
 
@@ -51,7 +51,7 @@ You have already configured your AWS credentials on your computer.  This should 
         }
     }
     ```
-- Refer to the online documentation for the AWS javascript SDK to learn how to fix the TODOs in the provided code:
+- Refer to the online documentation for the AWS JavaScript SDK to learn how to fix the TODOs in the provided code:
     1. https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/
     1. https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/client/s3/command/PutObjectCommand/
 - Test your program by using it to upload some local files into an S3 bucket in your AWS account.

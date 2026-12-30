@@ -198,7 +198,7 @@ The Lambda/IAM exercise has been completed.
             KEY: EmailText  VALUE: My Email Text
             ```
         - Click the Send button
-    - (OPTIONAL. This step explains how to generate and use a client SDK in the project. This is NOT REQUIRED for the exercise.) To make it easier to call theAPI from a client program, API Gateway can generate a client SDK that hides some of the details involved in calling the API. Using a client SDK in the project is optional. The alternative is to construct and send custom HTTP requests. To use a client SDK,  generate one for the environment of choice, and incorporate it into the client project.  Client SDKs for the following environments can be generated: Java, Android, iOS, Javascript, Ruby
+    - **Optional:** API Gateway can generate a client SDK that simplifies calls from a client program. Using an SDK is not required; you can also construct and send HTTP requests directly. To use an SDK, generate one for your chosen environment and add it to the client project. Supported environments include Java, Android, iOS, JavaScript, and Ruby.
 
 1. Specify HTTP Status Codes
     - Follow the instructions here: [Mapping Exceptions to Error Codes in API Gateway](./api-gateway-mapping-error-codes.md) under the sections "Specify HTTP Status Codes in Method Response" and "Map Exceptions to Error Codes in Integration Response" to create status codes for 400 with the Lambda error regex of "[Bad Request]" and 500 with "[Server Error]".

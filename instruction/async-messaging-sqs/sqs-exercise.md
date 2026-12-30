@@ -45,7 +45,7 @@ You have already configured your AWS credentials on your computer.  This should 
         1. Click “Poll for Messages”
         1. You should see the message you sent in the queue (click More Details to see more details)
 - Step 3 - Write a program that sends messages to your queue:
-    1. Create a new Typescript project. Refer to the [Typescript Projects Slides](https://docs.google.com/presentation/d/1px37Y7yS8KsMWoY6GpkyO5h4tu5TNXtpMNfK8GQx6eI/edit?usp=sharing) or the [Image Editor](../../image-editor/image-editor.md) assignment if you need a refresher on how to do this.
+    1. Create a new TypeScript project. Refer to the [TypeScript Projects Slides](https://docs.google.com/presentation/d/1px37Y7yS8KsMWoY6GpkyO5h4tu5TNXtpMNfK8GQx6eI/edit?usp=sharing) or the [Image Editor](../../image-editor/image-editor.md) assignment if you need a refresher on how to do this.
     1. Create a file named SqsClient.ts containing the following code.  The queue URL can be found in the SQS console.
         ```
         import { SQSClient, SendMessageCommand } from "@aws-sdk/client-sqs";
@@ -72,13 +72,13 @@ You have already configured your AWS credentials on your computer.  This should 
 
         sendMessage();
         ```
-        - More information on accessing SQS from Javascript can be found here:
+        - More information on accessing SQS from JavaScript can be found here:
             - https://docs.aws.amazon.com/sdk-for-javascript/v3/developer-guide/javascript_sqs_code_examples.html.
     1. Install the AWS SDK in your project:
         ```
         npm install @aws-sdk/client-sqs
         ```
-    1. Install the Typescript types in your project:
+    1. Install the TypeScript types in your project:
         ```
         npm install --save-dev @types/aws-sdk
         ```
@@ -123,7 +123,7 @@ You have already configured your AWS credentials on your computer.  This should 
     1. Upload your code to the function
         1. Either:
             - Transpile the code, zip it,  and upload to the lambda, or
-            - Copy the code text into the lambda in the console, replacing 'event: any' with simply 'event' to make it javascript compatible.
+            - Copy the code into the Lambda console, replacing `event: any` with `event` to make it compatible with JavaScript.
         1. In the Runtime Settings section, make sure that the Handler field points to the handler function: (e.g., QueueProcessor.handler, or index.handler).
 - Step 6 - Connect your Lambda function to your SQS queue:
     1. Add a lambda trigger to your queue

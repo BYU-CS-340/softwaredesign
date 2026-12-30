@@ -45,13 +45,9 @@ Yes, it is expected that URLs and Mentions are clickable and take you to a webpa
 
 For Milestone 2, by functional we mean that your application should appear to work and make the appropriate calls to the backend. It should not crash or hang up. For example, when a user posts a status it should appear to work, however, the status does not need to appear in the feed or story.
 
-## Can I ask the TAs to review my UMLs?
+## UML questions
 
-You can ask the TAs specific questions about your UMLs. We cannot do a general review of your UMLs.
-
-## How do I show an Asynchronous call in a Sequence Diagram?
-
-This one-minute [video](https://www.youtube.com/shorts/QRA1Xes6VDo) explains how to represent an asynchronous message in a sequence diagram.
+For class and sequence diagram questions, see the [UML FAQ](../../instruction/modeling-uml/uml-faq.md).
 
 ## Can I ask the TAs to look over my architecture?
 
@@ -84,4 +80,4 @@ Object.defineProperty(appNavbarPresenter, "service", {
 });
 ```
 
-This defines the getter for the service explicitly so that it can be overrided / mocked so the child class can actually return the mockedService that we want for the test.
+This defines the getter for the service explicitly so that it can be overridden or mocked so the child class can actually return the mockedService that we want for the test.

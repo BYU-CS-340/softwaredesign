@@ -4,8 +4,8 @@
 
 **Write a Proxy that implements lazy loading**
 
-1. Create a new typescript project for this exercise
-    - **Note:** You can follow [these instructions](../typescript-fundamentals-1/standalone-typescript-project-setup-instructions.md) to setup a standalone Typescript project
+1. Create a new TypeScript project for this exercise.
+    - **Note:** You can follow [these instructions](../typescript-fundamentals-1/standalone-typescript-project-setup-instructions.md) to set up a standalone TypeScript project.
 1. Create an interface named Array2D that represents a two-dimensional array of numbers and contains the following methods:
     - A method that sets the value of an array element: set(row, col, value)
     - A method that returns the value of an array element: get(row, col)

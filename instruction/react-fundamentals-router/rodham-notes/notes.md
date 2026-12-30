@@ -10,7 +10,7 @@
 
 ## Let's review React concepts in the context of Tweeter client
 
-### CONCEPT: Web Page = HTML + Javascript + Events
+### CONCEPT: Web Page = HTML + JavaScript + Events
 	
 - [simple.html](./simple.html)
 

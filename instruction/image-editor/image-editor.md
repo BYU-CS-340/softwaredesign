@@ -4,4 +4,4 @@
 
 ## Pre-class Preparation
 
-Read the [Image Editor - Convert to Typescript](../../image-editor/image-editor.md) assignment specification.
+Read the [Image Editor - Convert to TypeScript](../../image-editor/image-editor.md) assignment specification.
