@@ -79,7 +79,7 @@ do
         # Lambda doesn't exist, create it
         aws lambda create-function \
             --function-name "$function_name" \
-            --runtime nodejs20.x \
+            --runtime nodejs26.x \
             --role $LAMBDA_ROLE \
             --handler "$handler" \
             --code S3Bucket=$BUCKET,S3Key=code/lambdalist.zip \

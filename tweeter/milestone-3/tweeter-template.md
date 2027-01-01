@@ -9,7 +9,7 @@ Description: SAM config for Tweeter server
 #
 Globals:
   Function:
-    Runtime: nodejs20.x
+    Runtime: nodejs26.x
     CodeUri: ./dist/
     Layers:
       - !Ref tweeterLayer
@@ -160,7 +160,7 @@ Resources:
       Description: dependencies layer for Tweeter server
       ContentUri: ./layer/
       CompatibleRuntimes:
-        - nodejs20.x
+        - nodejs26.x
       RetentionPolicy: DELETE
 
 
