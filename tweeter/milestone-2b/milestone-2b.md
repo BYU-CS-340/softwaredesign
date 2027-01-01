@@ -2,6 +2,9 @@
 
 > **AI usage for this milestone is Level 1 — Reference** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), the course default: AI helps you learn, but it never sees your work.
 
+> [!IMPORTANT]
+> **Git requirements:** This milestone has git requirements that are checked at the passoff. Read the **[Git Requirements in the syllabus](../../syllabus/syllabus.md#git-requirements)** before you start.
+
 For this milestone you will continue to work on the Tweeter UI. The starting point for this milestone is the code you ended up with after completing milestone 2A.
 
 ## Requirements
@@ -52,7 +55,9 @@ Most of the view layer duplication was eliminated as part of the milestone 1 ass
 
 ## Passoff
 
-Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy)
+Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy).
+
+The TAs will also check your git history against the [Git Requirements](../../syllabus/syllabus.md#git-requirements).
 
 ## Rubric
 

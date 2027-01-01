@@ -2,6 +2,9 @@
 
 > **AI usage for this milestone is Level 1 — Reference** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), the course default: AI helps you learn, but it never sees your work.
 
+> [!IMPORTANT]
+> **Git requirements:** This milestone has git requirements that are checked at the passoff. Read the **[Git Requirements in the syllabus](../../syllabus/syllabus.md#git-requirements)** and set up your private repository before you start.
+
 Before starting this milestone, you should review the description and domain model in the [course project overview](../project-overview/tweeter.md).
 
 Your assignment for this milestone is to cleanup the structure and design of the provided Tweeter UI by adding React components and React hooks. The assignment is divided into three parts.
@@ -37,6 +40,8 @@ In part three of the assignment, you will improve the provided Tweeter UI by add
 
 For this milestone, and all the other milestones, you will want to do a passoff with the TAs. We get extremely busy on the day of the passoff, so come early or before the due date to not wait as long. If you do come on the day of, hop on the passoff queue at least an hour before the TA office closes to give yourself the best chance of getting passed off before we close
 
-Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy)
+Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy).
+
+The TAs will also check your git history against the [Git Requirements](../../syllabus/syllabus.md#git-requirements).
 
 ## [Milestone 1 FAQ](./milestone-1-faq.md)

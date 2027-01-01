@@ -2,6 +2,9 @@
 
 > **AI usage for this milestone is Level 1 — Reference** (see the [AI Usage Level Definitions](https://cs.byu.edu/department/ai-policy)), the course default: AI helps you learn, but it never sees your work.
 
+> [!IMPORTANT]
+> **Git requirements:** This milestone has git requirements that are checked at the passoff. Read the **[Git Requirements in the syllabus](../../syllabus/syllabus.md#git-requirements)** before you start.
+
 For this milestone you will continue to work on the Tweeter UI. The starting point for this milestone is the code you ended up with after completing milestone 1. You are welcome (but not required or expected) to improve the design of your UI, but if you modify it, make sure your user interface includes all views needed to meet the requirements documented in the "Requirements" section of the [Course Project](../project-overview/tweeter.md) overview. **This is to be the front-end of your application only**, so do not make any requests to backend AWS services. Instead, your front-end application should have realistic dummy data that will later (i.e., in later milestones) be replaced with calls to such backend services.
 
 Although your Tweeter UI should be fully functional, it does not have a proper layered architecture, and contains a lot of duplicated code. Both of these are big problems. Your assignment for this milestone is to refactor the provided code to have a proper layered architecture. In the next assignment (milestone 2B) you will eliminate code duplication--much of which will be created in this milestone (milestone 2A).
@@ -63,7 +66,9 @@ Add public methods to your presenter classes as needed to allow views to call th
 
 ## Passoff
 
-Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy)
+Reference the policies on the [syllabus](../../syllabus/syllabus.md#passoff-policy).
+
+The TAs will also check your git history against the [Git Requirements](../../syllabus/syllabus.md#git-requirements).
 
 ## Rubric
 
